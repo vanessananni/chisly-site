@@ -8,8 +8,22 @@
           "PG4QZL5LT5.app.chisly.dev"
         ],
         "components": [
-          { "/": "/amico", "comment": "Link di invito all'amicizia" },
-          { "/": "/amico/", "comment": "Link di invito all'amicizia" }
+          {
+            "/": "/invito",
+            "comment": "Link di invito"
+          },
+          {
+            "/": "/invito/",
+            "comment": "Link di invito"
+          },
+          {
+            "/": "/amico",
+            "comment": "Vecchio link di invito, ancora valido"
+          },
+          {
+            "/": "/amico/",
+            "comment": "Vecchio link di invito, ancora valido"
+          }
         ]
       }
     ]
